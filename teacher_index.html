@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>香港小學中文教師資源站</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:   #1a2744;
+  --teal:   #1a7f7a;
+  --teal-l: #2aada7;
+  --gold:   #c9962a;
+  --gold-l: #e8b84b;
+  --rose:   #c94a5a;
+  --rose-l: #e8768a;
+  --sage:   #4a7c59;
+  --sage-l: #72b08a;
+  --purple: #6a4a9c;
+  --purple-l:#9a7ace;
+  --bg:     #f5f3ee;
+  --card:   #ffffff;
+  --text:   #1e1e2e;
+  --text-s: #5a5a72;
+  --border: #ddd8cc;
+  --r:      16px;
+  --r-s:    10px;
+  --sh:     0 4px 24px rgba(26,39,68,0.10);
+  --sh-h:   0 8px 40px rgba(26,39,68,0.18);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;}
+
+/* ── TOPBAR ── */
+.topbar{background:var(--navy);color:#a8b8d8;text-align:center;padding:8px 16px;font-size:0.82rem;letter-spacing:0.5px;}
+.topbar strong{color:#e8d8a8;}
+
+/* ── HEADER ── */
+header{background:linear-gradient(135deg,var(--navy) 0%,#2a3f6a 60%,#1a5566 100%);padding:28px 24px 20px;border-bottom:3px solid var(--gold);}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:20px;}
+.header-badge{width:56px;height:56px;border-radius:14px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0;}
+.site-title{font-family:'Noto Serif TC',serif;font-size:1.55rem;font-weight:900;color:#fff;letter-spacing:2px;line-height:1.25;}
+.site-sub{font-size:0.78rem;color:#a8c0d8;margin-top:4px;letter-spacing:1px;}
+.header-motto{margin-left:auto;text-align:right;font-family:'Noto Serif TC',serif;font-size:0.82rem;color:#c8d8e8;line-height:1.8;opacity:0.85;}
+
+/* ── NAV ── */
+.nav-section{background:#fff;border-bottom:2px solid var(--border);padding:10px 0;box-shadow:0 2px 12px rgba(26,39,68,0.08);}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
+.nav-btn{background:#f0ede8;border:2px solid var(--border);border-radius:30px;padding:7px 18px;font-size:0.88rem;font-weight:700;color:var(--navy);cursor:pointer;transition:all 0.2s;font-family:'Noto Sans TC',sans-serif;}
+.nav-btn:hover,.nav-btn.active{background:var(--teal);color:#fff;border-color:var(--teal);transform:translateY(-2px);box-shadow:0 4px 14px rgba(26,127,122,0.25);}
+
+/* ── MAIN ── */
+main{max-width:1100px;margin:0 auto;padding:32px 16px 70px;}
+.page{display:none;}
+.page.active{display:block;}
+
+/* ── BACK BTN ── */
+.back-btn{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--border);border-radius:30px;padding:8px 20px;font-size:0.9rem;font-weight:700;color:var(--teal);cursor:pointer;margin-bottom:24px;transition:all 0.2s;font-family:'Noto Sans TC',sans-serif;}
+.back-btn:hover{background:var(--teal);color:#fff;border-color:var(--teal);}
+
+/* ── DETAIL HEADER ── */
+.dh{border-radius:var(--r);padding:26px 30px;color:#fff;margin-bottom:24px;display:flex;align-items:center;gap:18px;position:relative;overflow:hidden;}
+.dh-navy{background:linear-gradient(135deg,var(--navy),#2a4a7a);}
+.dh-teal{background:linear-gradient(135deg,var(--teal),var(--teal-l));}
+.dh-gold{background:linear-gradient(135deg,#8a6010,var(--gold));}
+.dh-rose{background:linear-gradient(135deg,var(--rose),var(--rose-l));}
+.dh-sage{background:linear-gradient(135deg,var(--sage),var(--sage-l));}
+.dh-purple{background:linear-gradient(135deg,var(--purple),var(--purple-l));}
+.dh-multi{background:linear-gradient(135deg,var(--navy),var(--teal),var(--gold));}
+.dh .big-emoji{font-size:3rem;z-index:1;}
+.dh h2{font-family:'Noto Serif TC',serif;font-size:1.8rem;font-weight:900;z-index:1;}
+.dh p{opacity:0.9;font-size:0.9rem;margin-top:4px;z-index:1;}
+.dh-deco{position:absolute;right:24px;font-size:5rem;opacity:0.08;z-index:0;}
+
+/* ── HOME ── */
+.home-hero{text-align:center;padding:32px 20px 24px;}
+.home-hero h1{font-family:'Noto Serif TC',serif;font-size:1.9rem;font-weight:900;color:var(--navy);margin-bottom:8px;}
+.home-hero p{font-size:0.97rem;color:var(--text-s);max-width:560px;margin:0 auto 6px;}
+.motto-box{display:inline-block;background:var(--navy);color:var(--gold-l);border-radius:30px;padding:8px 24px;font-family:'Noto Serif TC',serif;font-size:0.88rem;letter-spacing:2px;margin-top:12px;}
+.home-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:28px;}
+.home-card{background:var(--card);border-radius:var(--r);padding:24px 18px 20px;text-align:center;cursor:pointer;border:2px solid var(--border);transition:all 0.22s;box-shadow:var(--sh);}
+.home-card:hover{transform:translateY(-7px);box-shadow:var(--sh-h);}
+.home-card.cn{border-top:4px solid var(--teal);}
+.home-card.cg{border-top:4px solid var(--gold);}
+.home-card.cr{border-top:4px solid var(--rose);}
+.home-card.cp{border-top:4px solid var(--purple);}
+.home-card.cs{border-top:4px solid var(--sage);}
+.home-card .emoji{font-size:2.4rem;margin-bottom:10px;}
+.home-card h3{font-family:'Noto Serif TC',serif;font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.home-card p{font-size:0.76rem;color:var(--text-s);line-height:1.5;}
+.tag{display:inline-block;margin-top:10px;border-radius:20px;padding:3px 12px;font-size:0.74rem;font-weight:700;}
+.tn{background:#e0f0ee;color:var(--teal);}
+.tg{background:#f5ecd0;color:#8a6010;}
+.tr{background:#fde8ec;color:var(--rose);}
+.tp{background:#ece5f5;color:var(--purple);}
+.ts{background:#e5f0e8;color:var(--sage);}
+
+/* ── SECTION CARDS ── */
+.sc{background:var(--card);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;border:2px solid var(--border);box-shadow:var(--sh);}
+.sc h3{font-family:'Noto Serif TC',serif;font-size:1.05rem;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.sc h3 .ico{background:#f0ede8;border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:0.9rem;}
+.c-teal{color:var(--teal);} .c-gold{color:#8a6010;} .c-rose{color:var(--rose);}
+.c-sage{color:var(--sage);} .c-purple{color:var(--purple);} .c-navy{color:var(--navy);}
+
+/* ── DEF BOX ── */
+.def{font-size:0.95rem;line-height:1.85;color:var(--text);background:#f8f6f2;border-left:4px solid var(--teal);padding:12px 16px;border-radius:0 var(--r-s) var(--r-s) 0;margin-bottom:4px;}
+.def.gold{border-left-color:var(--gold-l);background:#fdf8ee;}
+.def.rose{border-left-color:var(--rose-l);background:#fef5f6;}
+.def.sage{border-left-color:var(--sage-l);background:#f3f9f5;}
+.def.purple{border-left-color:var(--purple-l);background:#f7f4fc;}
+.def.navy{border-left-color:var(--navy);background:#f2f4f8;}
+
+/* ── TABLE ── */
+.ctable{width:100%;border-collapse:collapse;font-size:0.87rem;margin-top:8px;}
+.ctable th{padding:10px 12px;text-align:left;font-weight:700;color:#fff;font-size:0.85rem;}
+.ctable td{padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.65;}
+.ctable tr:last-child td{border-bottom:none;}
+.ctable tr:nth-child(even) td{background:#faf8f4;}
+.th-teal th{background:var(--teal);}
+.th-gold th{background:#8a6010;}
+.th-rose th{background:var(--rose);}
+.th-sage th{background:var(--sage);}
+.th-purple th{background:var(--purple);}
+.th-navy th{background:var(--navy);}
+.ctable th:first-child{border-radius:8px 0 0 0;}
+.ctable th:last-child{border-radius:0 8px 0 0;}
+
+/* ── TIP BOXES ── */
+.tip{background:#fdf8ee;border:2px solid var(--gold-l);border-radius:var(--r-s);padding:13px 16px;margin-bottom:10px;font-size:0.9rem;line-height:1.75;}
+.tip.warn{background:#fef5f6;border-color:var(--rose-l);}
+.tip.good{background:#f3f9f5;border-color:var(--sage-l);}
+.tip.info{background:#f2f4f8;border-color:var(--navy);}
+.tlabel{font-weight:900;margin-bottom:4px;display:block;}
+.tlabel.key{color:#8a6010;} .tlabel.warn{color:var(--rose);} .tlabel.good{color:var(--sage);} .tlabel.info{color:var(--navy);}
+
+/* ── SUBTABS ── */
+.stabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap;}
+.stab{background:#fff;border:2px solid var(--border);border-radius:30px;padding:7px 18px;font-size:0.87rem;font-weight:700;color:var(--navy);cursor:pointer;transition:all 0.2s;font-family:'Noto Sans TC',sans-serif;}
+.stab:hover,.stab.active{background:var(--teal);color:#fff;border-color:var(--teal);}
+.sc-content{display:none;}
+.sc-content.active{display:block;}
+
+/* ── QUOTE BLOCK ── */
+.qblock{background:var(--navy);color:#e8d8a8;border-radius:var(--r-s);padding:14px 18px;font-family:'Noto Serif TC',serif;font-size:0.95rem;line-height:1.8;letter-spacing:1px;margin-bottom:14px;text-align:center;}
+
+/* ── STEP TIMELINE ── */
+.timeline{position:relative;padding-left:40px;margin:16px 0;}
+.timeline::before{content:'';position:absolute;left:16px;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--teal),var(--gold));border-radius:4px;}
+.tstep{position:relative;margin-bottom:18px;}
+.tstep-num{position:absolute;left:-34px;top:6px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:0.82rem;flex-shrink:0;}
+.tstep-body{background:#fff;border-radius:var(--r-s);padding:14px 16px;border:2px solid var(--border);font-size:0.9rem;line-height:1.7;}
+.tstep-body strong{font-size:0.95rem;}
+
+/* ── GRID 2/3 col ── */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0;}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0;}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:12px 0;}
+@media(max-width:700px){.g2,.g3,.g4{grid-template-columns:1fr;}}
+@media(max-width:900px){.g4{grid-template-columns:1fr 1fr;}}
+
+/* ── VARK CARDS ── */
+.vark-card{border-radius:var(--r);padding:20px;border:2px solid;}
+.vark-V{background:#e8f5f4;border-color:var(--teal);} .vark-A{background:#fdf8ee;border-color:var(--gold-l);}
+.vark-R{background:#fef0f2;border-color:var(--rose-l);} .vark-K{background:#eef5ee;border-color:var(--sage-l);}
+.vark-badge{display:inline-block;width:42px;height:42px;border-radius:12px;font-size:1.5rem;display:flex;align-items:center;justify-content:center;margin-bottom:10px;font-family:'Noto Serif TC',serif;font-weight:900;color:#fff;}
+.vark-V .vark-badge{background:var(--teal);} .vark-A .vark-badge{background:var(--gold);}
+.vark-R .vark-badge{background:var(--rose);} .vark-K .vark-badge{background:var(--sage);}
+.vark-card h4{font-weight:900;font-size:0.98rem;margin-bottom:6px;}
+.vark-V h4{color:var(--teal);} .vark-A h4{color:#8a6010;} .vark-R h4{color:var(--rose);} .vark-K h4{color:var(--sage);}
+.vark-card p{font-size:0.84rem;color:var(--text-s);line-height:1.65;margin-bottom:10px;}
+
+/* ── DRAMA CARDS ── */
+.drama-card{background:#fff;border-radius:var(--r);padding:18px 20px;border:2px solid var(--border);border-left:5px solid var(--purple);}
+.drama-card h4{font-weight:900;color:var(--purple);font-size:0.97rem;margin-bottom:8px;}
+.drama-card p{font-size:0.86rem;color:var(--text-s);line-height:1.7;}
+.diff-badge{display:inline-block;font-size:0.75rem;font-weight:700;padding:2px 10px;border-radius:20px;background:#ece5f5;color:var(--purple);margin-bottom:6px;}
+
+/* ── CL CARDS ── */
+.cl-card{background:#fff;border-radius:var(--r);padding:18px 20px;border:2px solid var(--border);border-top:4px solid var(--sage);}
+.cl-card h4{font-weight:900;color:var(--sage);font-size:0.97rem;margin-bottom:8px;}
+
+/* ── SEN CARDS ── */
+.sen-card{border-radius:var(--r-s);padding:16px 18px;margin-bottom:12px;border:2px solid;}
+.sen-card h4{font-weight:900;font-size:0.95rem;margin-bottom:8px;}
+
+/* ── VALUE CARDS ── */
+.val-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:14px 0;}
+.val-card{background:#fff;border-radius:var(--r-s);padding:14px 12px;text-align:center;border:2px solid var(--border);box-shadow:var(--sh);}
+.val-card .vnum{width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--gold-l);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:0.85rem;margin:0 auto 8px;}
+.val-card h4{font-size:0.88rem;font-weight:900;color:var(--navy);margin-bottom:4px;}
+.val-card p{font-size:0.75rem;color:var(--text-s);line-height:1.5;}
+
+/* ── NSE BADGES ── */
+.nse-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:14px 0;}
+.nse-card{background:#fff;border-radius:var(--r-s);padding:14px 14px;border:2px solid var(--border);display:flex;gap:12px;align-items:flex-start;}
+.nse-num{background:var(--navy);color:var(--gold-l);border-radius:8px;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:0.82rem;margin-top:2px;}
+.nse-card h4{font-size:0.88rem;font-weight:900;color:var(--navy);margin-bottom:3px;}
+.nse-card p{font-size:0.77rem;color:var(--text-s);line-height:1.5;}
+
+/* ── SCENARIO CARDS ── */
+.scenario-box{background:linear-gradient(135deg,#f8f2e8,#fdf8ee);border:2px solid var(--gold-l);border-radius:var(--r);padding:20px 24px;margin-bottom:18px;}
+.scenario-box h4{font-family:'Noto Serif TC',serif;font-weight:700;color:#8a6010;margin-bottom:10px;font-size:1rem;}
+.principle-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0;}
+.principle{background:#fff;border-radius:var(--r-s);padding:12px 14px;border:2px solid var(--border);}
+.principle .pk{font-weight:900;color:var(--teal);font-size:0.88rem;margin-bottom:4px;}
+.principle p{font-size:0.83rem;color:var(--text-s);line-height:1.6;}
+@media(max-width:600px){.principle-grid{grid-template-columns:1fr;}}
+
+/* ── MEMO TABLE ── */
+.memo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0;}
+.memo-card{background:var(--card);border-radius:var(--r-s);padding:14px 16px;border:2px solid var(--border);border-left:4px solid var(--teal);}
+.memo-card h4{font-size:0.88rem;font-weight:900;color:var(--teal);margin-bottom:6px;}
+.memo-card .motto{font-family:'Noto Serif TC',serif;font-size:0.95rem;color:var(--navy);font-weight:700;letter-spacing:1px;margin-bottom:4px;}
+.memo-card p{font-size:0.78rem;color:var(--text-s);}
+
+/* ── FLOW DIAGRAM ── */
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0;}
+.flow-step{background:#fff;border:2px solid var(--teal);border-radius:30px;padding:8px 16px;font-size:0.84rem;font-weight:700;color:var(--teal);}
+.flow-arr{color:var(--gold);font-weight:900;font-size:1.1rem;}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);color:#a8b8c8;text-align:center;padding:20px;font-size:0.82rem;border-top:3px solid var(--gold);}
+footer strong{color:var(--gold-l);}
+</style>
+</head>
+<body>
+
+<div class="topbar">🍎 創立網站者：<strong>MS WONG MAN TING（Chrissy 老師）</strong></div>
+
+<header>
+  <div class="header-inner">
+    <div class="header-badge">📚</div>
+    <div>
+      <div class="site-title">香港小學中文教師資源站</div>
+      <div class="site-sub">教育資訊 · 教學法 · 情景應對 · 專業成長</div>
+    </div>
+    <div class="header-motto">
+      六讀情字問<br>語文教學穩
+    </div>
+  </div>
+</header>
+
+<div class="nav-section">
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="showHome()">🏠 首頁</button>
+    <button class="nav-btn" onclick="showPage('edu')">📋 教育資訊</button>
+    <button class="nav-btn" onclick="showPage('method')">🧠 教學法</button>
+    <button class="nav-btn" onclick="showPage('scenario')">💡 情景應對</button>
+    <button class="nav-btn" onclick="showPage('memo')">📌 速記總覽</button>
+  </div>
+</div>
+
+<main>
+
+<!-- ══════════ HOME ══════════ -->
+<div id="page-home" class="page active">
+  <div class="home-hero">
+    <h1>📚 香港小學中文教師資源站</h1>
+    <p>整合教育局資訊、教學法理論與實踐、情景應對策略，助教師專業成長。</p>
+    <div class="motto-box">終極記憶句：「六讀情字問，語文教學穩」</div>
+  </div>
+
+  <div class="home-grid">
+    <div class="home-card cn" onclick="showPage('edu')">
+      <div class="emoji">📋</div>
+      <h3>教育資訊</h3>
+      <p>七個學習宗旨・國家安全教育・十二個首要價值觀</p>
+      <span class="tag tn">教育局指引</span>
+    </div>
+    <div class="home-card cg" onclick="showPage('method');switchSub('method','m1')">
+      <div class="emoji">🔍</div>
+      <h3>六層次閱讀</h3>
+      <p>祝新華六層次：複解整伸評創，由淺入深理解文本</p>
+      <span class="tag tg">複解整伸評創</span>
+    </div>
+    <div class="home-card cn" onclick="showPage('method');switchSub('method','m2')">
+      <div class="emoji">✍️</div>
+      <h3>讀寫結合</h3>
+      <p>讀是根，寫是果，以讀促寫開花朵</p>
+      <span class="tag tn">仿擴縮感續</span>
+    </div>
+    <div class="home-card cr" onclick="showPage('method');switchSub('method','m3')">
+      <div class="emoji">🎭</div>
+      <h3>情境教學</h3>
+      <p>身臨其境學語文，有圖有聲有角色</p>
+      <span class="tag tr">視聽角生想</span>
+    </div>
+    <div class="home-card cg" onclick="showPage('method');switchSub('method','m4')">
+      <div class="emoji">🈳</div>
+      <h3>字理教學</h3>
+      <p>六書規律記心間，象指會形最多見</p>
+      <span class="tag tg">象指會形</span>
+    </div>
+    <div class="home-card cp" onclick="showPage('method');switchSub('method','m5')">
+      <div class="emoji">❓</div>
+      <h3>提問教學</h3>
+      <p>由淺入深問問問，學生思維節節升</p>
+      <span class="tag tp">低中高三層</span>
+    </div>
+    <div class="home-card cn" onclick="showPage('method');switchSub('method','m6')">
+      <div class="emoji">👁️</div>
+      <h3>VARK學習風格</h3>
+      <p>視聽讀動，因材施教，照顧多元學習者</p>
+      <span class="tag tn">V A R K</span>
+    </div>
+    <div class="home-card cp" onclick="showPage('method');switchSub('method','m7')">
+      <div class="emoji">🎬</div>
+      <h3>戲劇教學</h3>
+      <p>演中學，學中演，課文角色活起來</p>
+      <span class="tag tp">六種技巧</span>
+    </div>
+    <div class="home-card cs" onclick="showPage('method');switchSub('method','m8')">
+      <div class="emoji">🤝</div>
+      <h3>合作學習</h3>
+      <p>人人參與，共同負責，一起進步</p>
+      <span class="tag ts">五種結構</span>
+    </div>
+    <div class="home-card cr" onclick="showPage('scenario');switchSub('scenario','s3')">
+      <div class="emoji">🌟</div>
+      <h3>SEN支援</h3>
+      <p>三層架構支援特殊學習需要學生</p>
+      <span class="tag tr">課堂→小組→個別</span>
+    </div>
+    <div class="home-card cg" onclick="showPage('scenario');switchSub('scenario','s1')">
+      <div class="emoji">🤝</div>
+      <h3>同事意見不合</h3>
+      <p>對事不對人，以學生利益為先</p>
+      <span class="tag tg">五步法</span>
+    </div>
+    <div class="home-card cr" onclick="showPage('scenario');switchSub('scenario','s2')">
+      <div class="emoji">🚨</div>
+      <h3>課堂失控</h3>
+      <p>先處理情緒，後處理問題</p>
+      <span class="tag tr">即時五步法</span>
+    </div>
+  </div>
+
+  <div class="sc" style="margin-top:28px;border-left:4px solid var(--gold);">
+    <h3><span class="ico">📊</span><span class="c-navy">教學法總口訣對照表</span></h3>
+    <div style="overflow-x:auto;">
+    <table class="ctable th-navy">
+      <tr><th>#</th><th>教學法</th><th>核心口訣</th><th>關鍵字</th></tr>
+      <tr><td>1</td><td>祝新華六層次</td><td>複解整伸評創</td><td>由淺入深理解文本</td></tr>
+      <tr><td>2</td><td>讀寫結合</td><td>讀是根，寫是果</td><td>仿擴縮感續</td></tr>
+      <tr><td>3</td><td>情境教學</td><td>境中學，學中用</td><td>視聽角生想</td></tr>
+      <tr><td>4</td><td>字理教學</td><td>象指會形最多見</td><td>六書規律</td></tr>
+      <tr><td>5</td><td>提問教學</td><td>低中高，事因創</td><td>三層六類</td></tr>
+      <tr><td>6</td><td>VARK風格</td><td>視聽讀動</td><td>四種學習風格</td></tr>
+      <tr><td>7</td><td>戲劇教學</td><td>演中學，學中演</td><td>六種技巧</td></tr>
+      <tr><td>8</td><td>合作學習</td><td>拼想編輪評</td><td>五種結構</td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 教育資訊 ══════════ -->
+<div id="page-edu" class="page">
+  <button class="back-btn" onclick="showHome()">← 返回首頁</button>
+  <div class="dh dh-navy">
+    <div class="big-emoji">📋</div>
+    <div><h2>教育資訊</h2><p>香港教育局課程框架・國家安全教育・首要價值觀</p></div>
+    <div class="dh-deco">📋</div>
+  </div>
+
+  <div class="stabs">
+    <button class="stab active" onclick="switchSub('edu','e1')">🎯 七個學習宗旨</button>
+    <button class="stab" onclick="switchSub('edu','e2')">🏛️ 國家安全教育</button>
+    <button class="stab" onclick="switchSub('edu','e3')">❤️ 十二個首要價值觀</button>
+  </div>
+
+  <!-- 七個學習宗旨 -->
+  <div id="edu-e1" class="sc-content active">
+    <div class="sc">
+      <h3><span class="ico">🎯</span><span class="c-teal">七個學習宗旨</span></h3>
+      <div class="def">根據香港課程發展議會，香港課程旨在幫助學生達成七個學習宗旨，使他們成為全面發展的人。</div>
+      <div class="qblock" style="margin-top:14px;">口訣：「道智社科語美體」── 七個首字，一句記住！</div>
+      <div style="overflow-x:auto;">
+      <table class="ctable th-teal" style="margin-top:12px;">
+        <tr><th>#</th><th>宗旨</th><th>核心內容</th><th>中文科切入點</th></tr>
+        <tr><td><strong>1</strong></td><td><strong>道德</strong></td><td>培養正面價值觀和態度，成為有品格的公民</td><td>閱讀品德故事，寫讀後感</td></tr>
+        <tr><td><strong>2</strong></td><td><strong>智能</strong></td><td>提高認知能力，培養批判性思維和創意</td><td>高階提問，評鑑和創意寫作</td></tr>
+        <tr><td><strong>3</strong></td><td><strong>社交</strong></td><td>發展溝通協作能力，學會與人相處</td><td>合作學習，小組討論，口頭報告</td></tr>
+        <tr><td><strong>4</strong></td><td><strong>科學</strong></td><td>認識科學知識，了解世界的運作方式</td><td>閱讀說明文，介紹科學現象</td></tr>
+        <tr><td><strong>5</strong></td><td><strong>語文</strong></td><td>提升中英文讀寫聽說能力</td><td>中文科的核心目標</td></tr>
+        <tr><td><strong>6</strong></td><td><strong>美育</strong></td><td>培養欣賞美、創造美的能力</td><td>詩歌賞析，文章的語言美</td></tr>
+        <tr><td><strong>7</strong></td><td><strong>體育</strong></td><td>促進健康生活及體能發展</td><td>閱讀運動人物故事</td></tr>
+      </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 國家安全 -->
+  <div id="edu-e2" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">🏛️</span><span class="c-navy">國家安全教育 ── 十個範疇</span></h3>
+      <div class="def navy">根據香港教育局《國家安全教育課程框架》，中小學須涵蓋以下十個範疇。</div>
+      <div class="qblock" style="margin-top:14px;">口訣：「政軍國文科網海太資核」── 十個首字！</div>
+      <div class="nse-grid" style="margin-top:14px;">
+        <div class="nse-card"><div class="nse-num">1</div><div><h4>政治安全</h4><p>了解香港憲制地位，「一國兩制」基本概念</p></div></div>
+        <div class="nse-card"><div class="nse-num">2</div><div><h4>軍事安全</h4><p>認識解放軍保衛國家的角色</p></div></div>
+        <div class="nse-card"><div class="nse-num">3</div><div><h4>國土安全</h4><p>認識中國領土完整，地理知識</p></div></div>
+        <div class="nse-card"><div class="nse-num">4</div><div><h4>文化安全</h4><p>保護中華文化、語文，尊重民族傳統</p></div></div>
+        <div class="nse-card"><div class="nse-num">5</div><div><h4>科技安全</h4><p>個人資訊保護，負責任地使用科技</p></div></div>
+        <div class="nse-card"><div class="nse-num">6</div><div><h4>網絡安全</h4><p>網上安全意識，防止網絡欺凌</p></div></div>
+        <div class="nse-card"><div class="nse-num">7</div><div><h4>海洋安全</h4><p>認識中國的海洋資源和主權</p></div></div>
+        <div class="nse-card"><div class="nse-num">8</div><div><h4>太空安全</h4><p>認識中國航天發展成就</p></div></div>
+        <div class="nse-card"><div class="nse-num">9</div><div><h4>資源安全</h4><p>保育環境，珍惜資源</p></div></div>
+        <div class="nse-card"><div class="nse-num">10</div><div><h4>核安全</h4><p>和平使用核能的基本概念</p></div></div>
+      </div>
+      <div class="sc" style="margin-top:14px;border-color:#ddd;">
+        <h3><span class="ico">📖</span><span class="c-navy">中文科融入示例</span></h3>
+        <table class="ctable th-navy">
+          <tr><th>課文/題材</th><th>涵蓋範疇</th></tr>
+          <tr><td>閱讀有關航天英雄的篇章</td><td>太空安全</td></tr>
+          <tr><td>學習描寫中國山河的文章</td><td>國土安全</td></tr>
+          <tr><td>討論網絡欺凌的議論文</td><td>網絡安全</td></tr>
+          <tr><td>學習中華傳統節日的說明文</td><td>文化安全</td></tr>
+          <tr><td>閱讀保育環境的文章</td><td>資源安全</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 十二價值觀 -->
+  <div id="edu-e3" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">❤️</span><span class="c-rose">十二個首要培育的價值觀和態度</span></h3>
+      <div class="def rose">根據教育局《價值觀教育課程架構》，學校課程須首要培育學生以下十二個價值觀。</div>
+      <div class="qblock" style="margin-top:14px;background:var(--rose);color:#fff;">口訣：「堅尊責國承誠關守同勤珍家」── 十二個首字！</div>
+      <div class="val-grid" style="margin-top:14px;">
+        <div class="val-card"><div class="vnum">1</div><h4>堅毅</h4><p>面對困難不放棄，勇於克服挑戰</p></div>
+        <div class="val-card"><div class="vnum">2</div><h4>尊重他人</h4><p>理解和尊重不同背景的人</p></div>
+        <div class="val-card"><div class="vnum">3</div><h4>責任感</h4><p>對自己、家庭和社會負責</p></div>
+        <div class="val-card"><div class="vnum">4</div><h4>國民身份認同</h4><p>認識並認同自己的中國人身份</p></div>
+        <div class="val-card"><div class="vnum">5</div><h4>承擔精神</h4><p>願意付出，為社群服務</p></div>
+        <div class="val-card"><div class="vnum">6</div><h4>誠信</h4><p>誠實待人，言行一致</p></div>
+        <div class="val-card"><div class="vnum">7</div><h4>關愛</h4><p>關心他人，富有同理心</p></div>
+        <div class="val-card"><div class="vnum">8</div><h4>守法精神</h4><p>遵守法律和社會規範</p></div>
+        <div class="val-card"><div class="vnum">9</div><h4>同理心</h4><p>設身處地理解他人感受</p></div>
+        <div class="val-card"><div class="vnum">10</div><h4>勤勞</h4><p>努力上進，不怕辛苦</p></div>
+        <div class="val-card"><div class="vnum">11</div><h4>珍惜生命</h4><p>重視生命的價值，積極生活</p></div>
+        <div class="val-card"><div class="vnum">12</div><h4>家庭觀念</h4><p>重視家庭關係，孝親敬祖</p></div>
+      </div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-rose">
+        <tr><th>價值觀</th><th>中文科切入點</th></tr>
+        <tr><td>堅毅・責任感・勤勞</td><td>閱讀克服逆境的人物故事；寫作題：我的責任</td></tr>
+        <tr><td>國民身份認同</td><td>學習中國歷史文化的文章；中華傳統節日</td></tr>
+        <tr><td>關愛・同理心</td><td>抒情文：我最關心的人；角色扮演感受他人</td></tr>
+        <tr><td>誠信・守法精神</td><td>分析文章中誠實人物的行為；討論公民行為</td></tr>
+        <tr><td>家庭觀念</td><td>記敘文：我的家人；讀後感：家的意義</td></tr>
+        <tr><td>珍惜生命</td><td>抒情文：生命的意義；讀生命故事的感想</td></tr>
+      </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 教學法 ══════════ -->
+<div id="page-method" class="page">
+  <button class="back-btn" onclick="showHome()">← 返回首頁</button>
+  <div class="dh dh-teal">
+    <div class="big-emoji">🧠</div>
+    <div><h2>教學法</h2><p>八種核心教學法 ── 理論與實踐並重，適用於小學中文科</p></div>
+    <div class="dh-deco">🧠</div>
+  </div>
+
+  <div class="stabs">
+    <button class="stab active" onclick="switchSub('method','m1')">🔍 六層次</button>
+    <button class="stab" onclick="switchSub('method','m2')">✍️ 讀寫結合</button>
+    <button class="stab" onclick="switchSub('method','m3')">🎭 情境教學</button>
+    <button class="stab" onclick="switchSub('method','m4')">🈳 字理教學</button>
+    <button class="stab" onclick="switchSub('method','m5')">❓ 提問教學</button>
+    <button class="stab" onclick="switchSub('method','m6')">👁️ VARK</button>
+    <button class="stab" onclick="switchSub('method','m7')">🎬 戲劇教學</button>
+    <button class="stab" onclick="switchSub('method','m8')">🤝 合作學習</button>
+  </div>
+
+  <!-- M1: 六層次 -->
+  <div id="method-m1" class="sc-content active">
+    <div class="sc">
+      <h3><span class="ico">🔍</span><span class="c-teal">祝新華「六層次閱讀教學法」</span></h3>
+      <div class="qblock">口訣：「複解整伸評創」🎵「複述解釋要整理，伸展評鑑創新意」</div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-teal">
+        <tr><th>層次</th><th>能力</th><th>關鍵字</th><th>例子（《龜兔賽跑》）</th><th>例子（《荷花》）</th></tr>
+        <tr><td><strong>第一層</strong></td><td>複述</td><td>說出來</td><td>「文章講述了甚麼故事？」</td><td>「這篇文章描寫了甚麼地方的荷花？」</td></tr>
+        <tr><td><strong>第二層</strong></td><td>解釋</td><td>解釋詞</td><td>「『蹣跚』是甚麼意思？」</td><td>「『挨挨擠擠』描寫了荷葉怎樣的樣子？」</td></tr>
+        <tr><td><strong>第三層</strong></td><td>重整</td><td>歸納整理</td><td>「把兔子的行為依時間順序填入表格。」</td><td>「作者按甚麼順序描寫荷花？」</td></tr>
+        <tr><td><strong>第四層</strong></td><td>伸展</td><td>推斷聯繫</td><td>「你認為兔子下次還會輸嗎？找證據。」</td><td>「作者說『變成了荷花』，他的心情是怎樣的？」</td></tr>
+        <tr><td><strong>第五層</strong></td><td>評鑑</td><td>評價判斷</td><td>「作者用對比手法是否有效？」</td><td>「作者用了哪些感官描寫？有甚麼好處？」</td></tr>
+        <tr><td><strong>第六層</strong></td><td>創意</td><td>創新運用</td><td>「如果你來改寫結局，你會怎樣寫？」</td><td>「仿照作者的寫法，描寫一種你喜愛的花。」</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="tip"><span class="tlabel key">🔑 教學要點</span>問題設計要由低層次到高層次，循序漸進。不要每堂都停在第一、二層，要讓學生有機會思考第四至六層的問題。</div>
+    <div class="tip good"><span class="tlabel good">🌟 課堂流程</span>複述（全班齊答）→ 解釋（配詞語工作紙）→ 重整（小組完成表格）→ 伸展（同伴討論）→ 評鑑（個人書面）→ 創意（家課/延伸）</div>
+  </div>
+
+  <!-- M2: 讀寫結合 -->
+  <div id="method-m2" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">✍️</span><span class="c-gold">讀寫結合教學法</span></h3>
+      <div class="qblock" style="background:#8a6010;">口訣：「讀是根，寫是果，以讀促寫開花朵」🎵「仿擴縮感續」</div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-gold">
+        <tr><th>方式</th><th>說明</th><th>例子一</th><th>例子二</th></tr>
+        <tr><td><strong>仿寫</strong></td><td>模仿文章句式結構</td><td>學《春》後，仿寫「夏天來了……」</td><td>學排比句後，仿寫「媽媽的愛是……是……是……」</td></tr>
+        <tr><td><strong>擴寫</strong></td><td>把簡單的擴充詳細</td><td>把「小狗跑」擴寫成一段描寫</td><td>把古詩《靜夜思》改寫成短文</td></tr>
+        <tr><td><strong>縮寫</strong></td><td>把長文精簡</td><td>將500字文章縮寫成100字</td><td>將《龜兔賽跑》縮寫成一段話</td></tr>
+        <tr><td><strong>讀後感</strong></td><td>表達個人感受</td><td>讀《地球爺爺的手》後寫感想</td><td>讀《掌聲》後寫「你試過鼓勵別人嗎？」</td></tr>
+        <tr><td><strong>續寫</strong></td><td>延伸故事結局</td><td>《小馬過河》之後發生了甚麼？</td><td>《灰姑娘》的後續故事</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="sc" style="border-color:#e8b84b;">
+      <h3><span class="ico">🔄</span><span class="c-gold">課堂流程示例（《背影》）</span></h3>
+      <div class="flow">
+        <div class="flow-step" style="border-color:var(--gold);color:#8a6010;">閱讀《背影》</div>
+        <div class="flow-arr">→</div>
+        <div class="flow-step" style="border-color:var(--gold);color:#8a6010;">分析父親動作描寫手法（讀）</div>
+        <div class="flow-arr">→</div>
+        <div class="flow-step" style="border-color:var(--gold);color:#8a6010;">仿寫：描寫家人為你做的事（寫）</div>
+        <div class="flow-arr">→</div>
+        <div class="flow-step" style="border-color:var(--gold);color:#8a6010;">朗讀分享</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- M3: 情境教學 -->
+  <div id="method-m3" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">🎭</span><span class="c-rose">情境教學法</span></h3>
+      <div class="qblock" style="background:var(--rose);">口訣：「境中學，學中用，身臨其境記心中」🎵「有圖有聲有角色，語文課堂變舞台」</div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-rose">
+        <tr><th>情境類型</th><th>方法</th><th>例子一</th><th>例子二</th></tr>
+        <tr><td><strong>視覺情境</strong></td><td>圖片、影片</td><td>教《黃山奇石》前播放風景片</td><td>教《海底世界》前展示海洋圖</td></tr>
+        <tr><td><strong>聽覺情境</strong></td><td>音樂、音效</td><td>教《春雨》時播放雨聲</td><td>教《雷雨》時播放雷聲，感受氣氛</td></tr>
+        <tr><td><strong>角色情境</strong></td><td>角色扮演</td><td>《將相和》：學生分飾兩角</td><td>《賣火柴的小女孩》：演讀心聲</td></tr>
+        <tr><td><strong>生活情境</strong></td><td>聯繫真實生活</td><td>問：「你覺得自己像甚麼植物？」</td><td>讓學生製作自己的愛心賬單</td></tr>
+        <tr><td><strong>想像情境</strong></td><td>引導想像</td><td>「閉眼：你站在海邊，你看到……」</td><td>「如果你是那棵樹，你想說甚麼？」</td></tr>
+      </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- M4: 字理 -->
+  <div id="method-m4" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">🈳</span><span class="c-gold">字理教學法</span></h3>
+      <div class="qblock" style="background:#8a6010;">口訣：「象形像樣，指事有點，會意合體，形聲最多見」🎵「看字知意猜字音，六書規律記心間」</div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-gold">
+        <tr><th>六書類型</th><th>說明</th><th>例子一</th><th>例子二</th><th>教學活動</th></tr>
+        <tr><td><strong>象形</strong></td><td>字形像實物</td><td>「日」像太陽</td><td>「山」像山峰</td><td>畫出漢字演變圖</td></tr>
+        <tr><td><strong>指事</strong></td><td>加符號表意</td><td>「上」「下」</td><td>「本」（樹根加點）</td><td>手指指向配合講解</td></tr>
+        <tr><td><strong>會意</strong></td><td>兩字合成新意</td><td>「明」＝日＋月（光明）</td><td>「休」＝人＋木（休息）</td><td>拆字遊戲、字謎</td></tr>
+        <tr><td><strong>形聲</strong></td><td>形旁＋聲旁</td><td>「清」＝氵＋青</td><td>「媽」＝女＋馬</td><td>找同部首的字</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="sc" style="border-color:#e8b84b;">
+      <h3><span class="ico">🎮</span><span class="c-gold">課堂活動例子</span></h3>
+      <div class="g3">
+        <div style="background:#fdf8ee;border-radius:var(--r-s);padding:14px;border:2px solid #e8b84b;">
+          <div style="font-weight:900;color:#8a6010;margin-bottom:6px;">🔤 字形演變遊戲</div>
+          <p style="font-size:0.85rem;color:var(--text-s);line-height:1.65;">展示甲骨文→金文→楷書，讓學生猜是甚麼字。</p>
+        </div>
+        <div style="background:#fdf8ee;border-radius:var(--r-s);padding:14px;border:2px solid #e8b84b;">
+          <div style="font-weight:900;color:#8a6010;margin-bottom:6px;">📂 部首分類</div>
+          <p style="font-size:0.85rem;color:var(--text-s);line-height:1.65;">把「河、海、湖、泳」歸類，發現「氵」與水有關。</p>
+        </div>
+        <div style="background:#fdf8ee;border-radius:var(--r-s);padding:14px;border:2px solid #e8b84b;">
+          <div style="font-weight:900;color:#8a6010;margin-bottom:6px;">🧩 字謎</div>
+          <p style="font-size:0.85rem;color:var(--text-s);line-height:1.65;">「一人靠在樹旁」→「休」；「日月同輝」→「明」</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- M5: 提問 -->
+  <div id="method-m5" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">❓</span><span class="c-purple">提問教學法</span></h3>
+      <div class="qblock" style="background:var(--purple);">口訣：「低問事實，中問原因，高問評創動腦筋」🎵「由淺入深問問問，學生思維節節升」</div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-purple">
+        <tr><th>層次</th><th>問題類型</th><th>例子（《烏鴉喝水》）</th><th>例子（《小王子》）</th></tr>
+        <tr><td><strong>低階・記憶</strong></td><td>文中有甚麼？</td><td>「烏鴉用甚麼方法喝到水？」</td><td>「小王子來自哪個星球？」</td></tr>
+        <tr><td><strong>低階・理解</strong></td><td>是甚麼意思？</td><td>「『漸漸』說明了甚麼？」</td><td>「玫瑰花代表了甚麼？」</td></tr>
+        <tr><td><strong>中階・應用</strong></td><td>怎樣用？</td><td>「你能用『漸漸』造句嗎？」</td><td>「仿照小王子的旅程，設計你的旅程。」</td></tr>
+        <tr><td><strong>中階・分析</strong></td><td>為甚麼？</td><td>「作者為何寫烏鴉失敗的過程？」</td><td>「為甚麼小王子要離開星球？」</td></tr>
+        <tr><td><strong>高階・評鑑</strong></td><td>你認為？</td><td>「烏鴉的方法是最好的嗎？」</td><td>「你同意『馴服』是愛的表現嗎？」</td></tr>
+        <tr><td><strong>高階・創造</strong></td><td>如果你？</td><td>「如果你是烏鴉，你會怎樣做？」</td><td>「如果你有一個星球，你放甚麼？」</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="g2" style="margin-top:0;">
+      <div class="tip warn"><span class="tlabel warn">❌ 避免</span>只問「對不對？」「是不是？」── 這類封閉式問題不能引發思考。</div>
+      <div class="tip good"><span class="tlabel good">✅ 多用</span>「為甚麼」「你認為」「如果」「有甚麼不同」── 給學生思考時間（3-5秒）再點名。</div>
+    </div>
+  </div>
+
+  <!-- M6: VARK -->
+  <div id="method-m6" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">👁️</span><span class="c-teal">VARK 學習風格理論</span></h3>
+      <div class="def">VARK 由 Neil Fleming 於 1987 年提出，代表四種不同的學習風格，幫助教師了解學生的學習偏好，從而設計更適切的教學活動。</div>
+      <div class="qblock" style="margin-top:12px;">口訣：「視聽讀動，因材施教」── 了解學生學習風格，教學設計更到位</div>
+    </div>
+    <div class="g2" style="margin-top:0;">
+      <div class="vark-card vark-V">
+        <div class="vark-badge">V</div>
+        <h4>Visual 視覺型</h4>
+        <p>透過圖像、圖表、顏色和空間排列來學習。喜歡看腦圖、流程圖、顏色標記。</p>
+        <table class="ctable" style="font-size:0.82rem;">
+          <tr style="background:#c8eded;"><td style="font-weight:700;padding:6px 8px;">教學活動</td><td style="padding:6px 8px;">具體做法</td></tr>
+          <tr><td style="padding:6px 8px;">腦圖整理</td><td style="padding:6px 8px;">教完《荷花》後，讓學生畫腦圖整理文章結構</td></tr>
+          <tr><td style="padding:6px 8px;">顏色標記</td><td style="padding:6px 8px;">紅色標修辭手法，藍色標感官描寫</td></tr>
+          <tr><td style="padding:6px 8px;">圖文對照</td><td style="padding:6px 8px;">展示圖片，對應文中的描寫句子</td></tr>
+        </table>
+        <div class="tip good" style="margin-top:10px;margin-bottom:0;"><span class="tlabel good" style="font-size:0.8rem;">✅ 教師提示</span><span style="font-size:0.82rem;">多用白板圖解、課室海報，讓學生自行繪製腦圖</span></div>
+      </div>
+      <div class="vark-card vark-A">
+        <div class="vark-badge">A</div>
+        <h4>Auditory 聽覺型</h4>
+        <p>透過聆聽和說話來學習。喜歡討論、朗讀、口頭複述，讀書時喜歡出聲讀。</p>
+        <table class="ctable" style="font-size:0.82rem;">
+          <tr style="background:#f5e8c8;"><td style="font-weight:700;padding:6px 8px;">教學活動</td><td style="padding:6px 8px;">具體做法</td></tr>
+          <tr><td style="padding:6px 8px;">朗讀課文</td><td style="padding:6px 8px;">齊讀、分組朗讀、演繹式朗讀</td></tr>
+          <tr><td style="padding:6px 8px;">課堂討論</td><td style="padding:6px 8px;">「你認為龜兔賽跑的道理是甚麼？」</td></tr>
+          <tr><td style="padding:6px 8px;">辯論活動</td><td style="padding:6px 8px;">「網絡交友是否安全？」小型辯論</td></tr>
+        </table>
+        <div class="tip" style="margin-top:10px;margin-bottom:0;"><span class="tlabel key" style="font-size:0.8rem;">✅ 教師提示</span><span style="font-size:0.82rem;">多設計「說」的活動：說故事、口頭報告、節奏朗誦</span></div>
+      </div>
+      <div class="vark-card vark-R">
+        <div class="vark-badge">R</div>
+        <h4>Read-Write 讀寫型</h4>
+        <p>透過閱讀文字和書寫筆記來學習。喜歡整理清單、閱讀、做筆記、書面作業。</p>
+        <table class="ctable" style="font-size:0.82rem;">
+          <tr style="background:#fde0e5;"><td style="font-weight:700;padding:6px 8px;">教學活動</td><td style="padding:6px 8px;">具體做法</td></tr>
+          <tr><td style="padding:6px 8px;">筆記整理</td><td style="padding:6px 8px;">自行整理課文生字詞解釋的筆記</td></tr>
+          <tr><td style="padding:6px 8px;">仿寫練習</td><td style="padding:6px 8px;">讀完《春》後，仿寫「秋天的大地」</td></tr>
+          <tr><td style="padding:6px 8px;">日記寫作</td><td style="padding:6px 8px;">每週寫一篇日記，培養讀寫習慣</td></tr>
+        </table>
+        <div class="tip warn" style="margin-top:10px;margin-bottom:0;"><span class="tlabel warn" style="font-size:0.8rem;">✅ 教師提示</span><span style="font-size:0.82rem;">提供清晰講義，鼓勵建立個人詞語積累本</span></div>
+      </div>
+      <div class="vark-card vark-K">
+        <div class="vark-badge">K</div>
+        <h4>Kinesthetic 動態型</h4>
+        <p>透過動手做、親身體驗來學習。喜歡活動、遊戲、角色扮演，難以長時間靜坐。</p>
+        <table class="ctable" style="font-size:0.82rem;">
+          <tr style="background:#d8eedd;"><td style="font-weight:700;padding:6px 8px;">教學活動</td><td style="padding:6px 8px;">具體做法</td></tr>
+          <tr><td style="padding:6px 8px;">角色扮演</td><td style="padding:6px 8px;">把《將相和》改編成短劇，分組演出</td></tr>
+          <tr><td style="padding:6px 8px;">字卡遊戲</td><td style="padding:6px 8px;">用字卡玩「詞語接龍」或「成語配對」</td></tr>
+          <tr><td style="padding:6px 8px;">便利貼活動</td><td style="padding:6px 8px;">站立討論，用便利貼在黑板貼出文章要素</td></tr>
+        </table>
+        <div class="tip good" style="margin-top:10px;margin-bottom:0;"><span class="tlabel good" style="font-size:0.8rem;">✅ 教師提示</span><span style="font-size:0.82rem;">多設計動手活動，允許學生適度移動</span></div>
+      </div>
+    </div>
+    <div class="tip info" style="margin-top:4px;"><span class="tlabel info">⚠️ 重要提醒</span>大多數學生並非純粹屬於某一類型，而是多種風格的混合。教師應盡量在課堂中<strong>結合多種方式</strong>，照顧不同學習風格的學生需要。</div>
+  </div>
+
+  <!-- M7: 戲劇 -->
+  <div id="method-m7" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">🎬</span><span class="c-purple">戲劇教學法</span></h3>
+      <div class="def purple">戲劇教學法（Drama in Education）透過戲劇活動讓學生親身體驗課文情境，深化理解、培養創意和語文表達能力。</div>
+      <div class="qblock" style="margin-top:12px;background:var(--purple);">口訣：「演中學，學中演，課文角色活起來」</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-bottom:18px;">
+      <div class="drama-card">
+        <div class="diff-badge">⭐⭐ 中級</div>
+        <h4>1. 角色扮演（Role Play）</h4>
+        <p>學生扮演文章中的角色，以第一身體驗角色的感受和處境。</p>
+        <div style="margin-top:10px;background:#f7f4fc;border-radius:8px;padding:10px;font-size:0.83rem;line-height:1.65;border:1px solid #d4b8f0;">
+          <strong style="color:var(--purple);">中文課例子：</strong><br>
+          ▸ 《將相和》：分飾藺相如與廉頗，重演「負荊請罪」<br>
+          ▸ 記敘文教學：學生說出「那一刻我的感受是……」
+        </div>
+      </div>
+      <div class="drama-card">
+        <div class="diff-badge">⭐ 較易</div>
+        <h4>2. 定格畫面（Freeze Frame）</h4>
+        <p>學生用身體定格成靜止畫面，呈現文章中某一關鍵時刻。</p>
+        <div style="margin-top:10px;background:#f7f4fc;border-radius:8px;padding:10px;font-size:0.83rem;line-height:1.65;border:1px solid #d4b8f0;">
+          <strong style="color:var(--purple);">中文課例子：</strong><br>
+          ▸ 《龜兔賽跑》：定格「兔子在樹下睡覺」的畫面<br>
+          ▸ 情感詞語：用定格表現「沮喪」「驚喜」「感動」
+        </div>
+      </div>
+      <div class="drama-card">
+        <div class="diff-badge">⭐⭐ 中級</div>
+        <h4>3. 思路追蹤（Thought Tracking）</h4>
+        <p>學生定格後，教師觸碰其肩膀，被觸碰者說出角色此刻的內心想法。</p>
+        <div style="margin-top:10px;background:#f7f4fc;border-radius:8px;padding:10px;font-size:0.83rem;line-height:1.65;border:1px solid #d4b8f0;">
+          <strong style="color:var(--purple);">中文課例子：</strong><br>
+          ▸ 《背影》：扮演父親爬月台，說出內心獨白<br>
+          ▸ 《荷花》：扮演「化身荷花」的作者，說出感受
+        </div>
+      </div>
+      <div class="drama-card">
+        <div class="diff-badge">⭐⭐⭐ 較難</div>
+        <h4>4. 熱座椅（Hot Seating）</h4>
+        <p>一名學生扮演文中角色坐在「熱座椅」上，其他學生以記者身份提問。</p>
+        <div style="margin-top:10px;background:#f7f4fc;border-radius:8px;padding:10px;font-size:0.83rem;line-height:1.65;border:1px solid #d4b8f0;">
+          <strong style="color:var(--purple);">中文課例子：</strong><br>
+          ▸ 扮演兔子：「你輸了比賽之後有甚麼感受？」<br>
+          ▸ 議論文教學：扮演某一立場的人，回答同學質疑
+        </div>
+      </div>
+      <div class="drama-card">
+        <div class="diff-badge">⭐⭐⭐ 較難</div>
+        <h4>5. 即興演出（Improvisation）</h4>
+        <p>學生在沒有劇本的情況下，即興演繹課文情節或延伸故事。</p>
+        <div style="margin-top:10px;background:#f7f4fc;border-radius:8px;padding:10px;font-size:0.83rem;line-height:1.65;border:1px solid #d4b8f0;">
+          <strong style="color:var(--purple);">中文課例子：</strong><br>
+          ▸ 續寫練習前：先即興演出《小馬過河》的後續<br>
+          ▸ 說明文：即興扮演某種動物的「導賞員」
+        </div>
+      </div>
+      <div class="drama-card">
+        <div class="diff-badge">⭐⭐⭐⭐ 高級</div>
+        <h4>6. 論壇劇場（Forum Theatre）</h4>
+        <p>演出有衝突的情境，演到一半暫停，觀眾可上台嘗試不同方式解決問題。</p>
+        <div style="margin-top:10px;background:#f7f4fc;border-radius:8px;padding:10px;font-size:0.83rem;line-height:1.65;border:1px solid #d4b8f0;">
+          <strong style="color:var(--purple);">中文課例子：</strong><br>
+          ▸ 演出「網絡欺凌」情境，讓同學上台嘗試應對<br>
+          ▸ 「同學發生爭執」，請觀眾用合適說話方式調解
+        </div>
+      </div>
+    </div>
+    <div class="tip good"><span class="tlabel good">✅ 重要提示</span>戲劇活動前先建立安全的課堂氣氛；活動後要有「出戲」環節（脫離角色）；結合寫作：「演完後，把感受寫成一段文字」。</div>
+  </div>
+
+  <!-- M8: 合作學習 -->
+  <div id="method-m8" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">🤝</span><span class="c-sage">合作學習法</span></h3>
+      <div class="def sage">合作學習（Cooperative Learning）不只是「小組討論」，而是有結構的協作學習，確保<strong>每個學生</strong>都積極參與，並對小組的學習成果負責。</div>
+      <div class="qblock" style="margin-top:12px;background:var(--sage);">口訣：「拼想編輪評」── 五種結構，人人參與</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-bottom:14px;">
+      <div class="cl-card">
+        <h4>1. 拼圖法（Jigsaw）</h4>
+        <p style="font-size:0.85rem;color:var(--text-s);line-height:1.7;margin-bottom:10px;">把學習內容分為幾部分，各成員各負責一部分成為「專家」，再回組互教。</p>
+        <div style="background:#f3f9f5;border-radius:8px;padding:10px;font-size:0.82rem;line-height:1.65;border:1px solid #b0d8b8;">
+          <strong style="color:var(--sage);">中文課例子：</strong><br>
+          ▸ 《荷花》4段：每人分析一段修辭手法，回組互教<br>
+          ▸ 五種文體：每人深入研究一種，回組後教其他人
+        </div>
+        <div style="margin-top:8px;font-size:0.78rem;color:var(--sage);font-weight:700;">⏱ 25-40分鐘 ｜ 4-6人組</div>
+      </div>
+      <div class="cl-card">
+        <h4>2. 想想配對分享（Think-Pair-Share）</h4>
+        <p style="font-size:0.85rem;color:var(--text-s);line-height:1.7;margin-bottom:10px;">先個人思考，再與旁邊同伴討論，最後向全班分享。最簡單易用的合作學習結構。</p>
+        <div style="background:#f3f9f5;border-radius:8px;padding:10px;font-size:0.82rem;line-height:1.65;border:1px solid #b0d8b8;">
+          <strong style="color:var(--sage);">中文課例子：</strong><br>
+          ▸ 「文中主角為甚麼這樣做？先想，再和同伴說。」<br>
+          ▸ 寫作前：「你打算用甚麼方法開頭？和同伴討論。」
+        </div>
+        <div style="margin-top:8px;font-size:0.78rem;color:var(--sage);font-weight:700;">⏱ 3-5分鐘 ｜ 2人</div>
+      </div>
+      <div class="cl-card">
+        <h4>3. 編號頭腦（Numbered Heads Together）</h4>
+        <p style="font-size:0.85rem;color:var(--text-s);line-height:1.7;margin-bottom:10px;">小組成員各自編號，共同討論後，教師隨機叫號，被叫到的成員代表組別回答。</p>
+        <div style="background:#f3f9f5;border-radius:8px;padding:10px;font-size:0.82rem;line-height:1.65;border:1px solid #b0d8b8;">
+          <strong style="color:var(--sage);">中文課例子：</strong><br>
+          ▸ 「記敘文六要素是甚麼？討論後等我叫號回答。」<br>
+          ▸ 「這段文字用了甚麼修辭？2號來代表組別說明。」
+        </div>
+        <div style="margin-top:8px;font-size:0.78rem;color:var(--sage);font-weight:700;">⏱ 5-10分鐘 ｜ 4人組</div>
+      </div>
+      <div class="cl-card">
+        <h4>4. 輪流分享（Round Robin）</h4>
+        <p style="font-size:0.85rem;color:var(--text-s);line-height:1.7;margin-bottom:10px;">小組成員輪流發言，每人說一個答案或想法，不重複，不批評，直至沒有新意見。</p>
+        <div style="background:#f3f9f5;border-radius:8px;padding:10px;font-size:0.82rem;line-height:1.65;border:1px solid #b0d8b8;">
+          <strong style="color:var(--sage);">中文課例子：</strong><br>
+          ▸ 「說出一個描寫春天的詞語，輪流說，不重複。」<br>
+          ▸ 寫作頭腦風暴：「關於媽媽，你有哪些記憶？」
+        </div>
+        <div style="margin-top:8px;font-size:0.78rem;color:var(--sage);font-weight:700;">⏱ 5-15分鐘 ｜ 4-6人組</div>
+      </div>
+      <div class="cl-card">
+        <h4>5. 同伴互評（Peer Assessment）</h4>
+        <p style="font-size:0.85rem;color:var(--text-s);line-height:1.7;margin-bottom:10px;">學生互相閱讀對方作品，根據評分準則給予回饋。用「兩星一願」格式。</p>
+        <div style="background:#f3f9f5;border-radius:8px;padding:10px;font-size:0.82rem;line-height:1.65;border:1px solid #b0d8b8;">
+          <strong style="color:var(--sage);">中文課例子：</strong><br>
+          ▸ 寫作課後：互評作文，找出對方用得好的修辭手法<br>
+          ▸ 說話訓練後：互評朗讀的聲調、表情和流暢度
+        </div>
+        <div style="margin-top:8px;font-size:0.78rem;color:var(--sage);font-weight:700;">⏱ 10-20分鐘 ｜ 2人</div>
+      </div>
+    </div>
+    <div class="tip good"><span class="tlabel good">✅ 成功關鍵</span>清晰的角色分工（記錄員・報告員・計時員・鼓勵員）｜ 明確的任務和時間 ｜ 個人問責 ｜ 教師巡視觀察各組討論</div>
+    <div class="tip warn"><span class="tlabel warn">⚠️ 注意</span>避免讓同一批同學永遠主導討論。輪換組別和角色，確保每人都有機會擔任不同角色。</div>
+  </div>
+</div>
+
+<!-- ══════════ 情景應對 ══════════ -->
+<div id="page-scenario" class="page">
+  <button class="back-btn" onclick="showHome()">← 返回首頁</button>
+  <div class="dh dh-gold">
+    <div class="big-emoji">💡</div>
+    <div><h2>情景應對</h2><p>同事意見不合・課堂失控・SEN學生支援 ── 專業應對策略</p></div>
+    <div class="dh-deco">💡</div>
+  </div>
+
+  <div class="stabs">
+    <button class="stab active" onclick="switchSub('scenario','s1')">🤝 同事意見不合</button>
+    <button class="stab" onclick="switchSub('scenario','s2')">🚨 課堂失控</button>
+    <button class="stab" onclick="switchSub('scenario','s3')">🌟 SEN學生支援</button>
+  </div>
+
+  <!-- S1: 同事意見 -->
+  <div id="scenario-s1" class="sc-content active">
+    <div class="scenario-box">
+      <h4>📌 情景描述</h4>
+      <p style="font-size:0.9rem;line-height:1.75;color:var(--text);">你與同科老師對某個教學方法或課程安排持不同意見，例如：你認為應以讀寫結合為主，對方認為應以操練試卷為主，雙方僵持不下，課堂氣氛開始緊張。</p>
+    </div>
+    <div class="sc">
+      <h3><span class="ico">🔄</span><span class="c-gold">五步法：處理同事意見不合</span></h3>
+      <div class="timeline">
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--teal);">1</div>
+          <div class="tstep-body"><strong>冷靜聆聽（先聽後說）</strong><br>讓對方說完，不打斷，用「我明白你的意思是……」確認理解。<br><span style="color:var(--rose);font-size:0.82rem;">❌ 避免：「你是錯的」「你根本不明白」</span></div>
+        </div>
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--gold);">2</div>
+          <div class="tstep-body"><strong>確認共同目標（學生的最大利益）</strong><br>說：「我們都希望學生進步，只是方法不同。」找共同點，減少對立感。</div>
+        </div>
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--rose);">3</div>
+          <div class="tstep-body"><strong>提出客觀依據</strong><br>引用教育局課程指引、學術研究或學生成績數據。以事實說話，非個人喜好。</div>
+        </div>
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--purple);">4</div>
+          <div class="tstep-body"><strong>提出折衷方案</strong><br>建議兩種方法都試用一個月，再比較效果。保持開放態度，願意妥協。</div>
+        </div>
+        <div class="tstep" style="margin-bottom:0;">
+          <div class="tstep-num" style="background:var(--sage);">5</div>
+          <div class="tstep-body"><strong>必要時請上級協調</strong><br>若仍無共識，可請科主任以學校整體方向作最後決定。對事不對人，保持專業。</div>
+        </div>
+      </div>
+    </div>
+    <div class="principle-grid">
+      <div class="principle"><div class="pk">🔑 對事不對人</div><p>討論教學方法，不攻擊個人人格或專業能力。</p></div>
+      <div class="principle"><div class="pk">🔑 以學生利益為先</div><p>把分歧拉回到「對學生最好的是甚麼？」</p></div>
+      <div class="principle"><div class="pk">🔑 私下溝通優先</div><p>不在學生或其他老師面前爭論，保護雙方尊嚴。</p></div>
+      <div class="principle"><div class="pk">🔑 保持尊重</div><p>即使不同意，也承認對方的出發點是好的。</p></div>
+    </div>
+    <div class="sc" style="border-color:#e8b84b;margin-top:14px;">
+      <h3><span class="ico">🎤</span><span class="c-gold">參考回應示例</span></h3>
+      <div style="background:#fdf8ee;border-radius:var(--r-s);padding:14px;border-left:4px solid var(--gold);font-size:0.9rem;line-height:1.8;">
+        <strong>同事說：</strong>「小學中文應該多操練，應考技巧最重要。」<br><br>
+        <strong>你的回應（五步法）：</strong>「我理解你非常重視學生的考試成績，這也是我的目標（確認共同點）。我想分享一些讀寫結合的研究結果，數據顯示它同時能提升閱讀理解和寫作能力（客觀依據）。我們能否先在一個班試行一個月，看看效果（折衷方案）？」
+      </div>
+    </div>
+  </div>
+
+  <!-- S2: 課堂失控 -->
+  <div id="scenario-s2" class="sc-content">
+    <div class="scenario-box" style="background:linear-gradient(135deg,#fef5f6,#fde8ec);border-color:var(--rose-l);">
+      <h4 style="color:var(--rose);">📌 情景描述</h4>
+      <p style="font-size:0.9rem;line-height:1.75;color:var(--text);">課堂進行中，某學生突然大聲喧嘩、不停打擾其他同學、拒絕服從指示，甚至出現情緒爆發、摔書、哭鬧等行為，令課堂秩序大亂。</p>
+    </div>
+    <div class="sc">
+      <h3><span class="ico">🚨</span><span class="c-rose">即時處理五步法</span></h3>
+      <div class="timeline">
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--teal);">1</div>
+          <div class="tstep-body"><strong>保持冷靜（教師情緒穩定是關鍵）</strong><br>深呼吸，放慢語速，保持平靜的眼神和語調。教師的情緒會直接影響學生。</div>
+        </div>
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--gold);">2</div>
+          <div class="tstep-body"><strong>即時處理（低調介入，保護學生尊嚴）</strong>
+            <div style="margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:0.85rem;">
+              <div style="background:#fef5f6;border-radius:6px;padding:8px;border:1px solid #f9a8c9;">輕度騷擾 → 眼神接觸＋走近學生</div>
+              <div style="background:#fef5f6;border-radius:6px;padding:8px;border:1px solid #f9a8c9;">拒絕指示 → 給予選擇：「你可以選A或B」</div>
+              <div style="background:#fef5f6;border-radius:6px;padding:8px;border:1px solid #f9a8c9;">情緒爆發 → 低聲邀請到課室外談話</div>
+              <div style="background:#fef5f6;border-radius:6px;padding:8px;border:1px solid #f9a8c9;">肢體行為 → 立即分隔，通知訓輔老師</div>
+            </div>
+          </div>
+        </div>
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--rose);">3</div>
+          <div class="tstep-body"><strong>安撫情緒（先處理情緒，後處理問題）</strong><br>「我看到你很不開心，能告訴我發生了甚麼嗎？」情緒激動時說道理沒用。</div>
+        </div>
+        <div class="tstep">
+          <div class="tstep-num" style="background:var(--purple);">4</div>
+          <div class="tstep-body"><strong>跟進原因（課後個別傾談）</strong><br>了解是否有家庭問題、學習困難、被欺凌或情緒障礙。聯絡家長，共同制定支援計劃。</div>
+        </div>
+        <div class="tstep" style="margin-bottom:0;">
+          <div class="tstep-num" style="background:var(--sage);">5</div>
+          <div class="tstep-body"><strong>預防再發（建立長期支援機制）</strong><br>如有需要，轉介學校社工或輔導老師。建立正向關係，平日多給予關注和肯定。</div>
+        </div>
+      </div>
+    </div>
+    <div class="principle-grid">
+      <div class="principle"><div class="pk" style="color:var(--rose);">🔑 情緒先，問題後</div><p>先讓學生平靜下來，才能有效溝通。</p></div>
+      <div class="principle"><div class="pk" style="color:var(--rose);">🔑 保護學生尊嚴</div><p>不在全班面前羞辱或大聲責罵。</p></div>
+      <div class="principle"><div class="pk" style="color:var(--rose);">🔑 給學生台階下</div><p>提供選擇而非命令，減低對抗情緒。</p></div>
+      <div class="principle"><div class="pk" style="color:var(--rose);">🔑 尋求支援</div><p>教師不必獨力應對，可通知訓輔主任。</p></div>
+    </div>
+    <div class="tip good" style="margin-top:14px;"><span class="tlabel good">🌟 長期預防策略</span>建立清晰課堂規則（第一課說明）｜ 多表揚良好行為（正強化）｜ 課堂活動多元化 ｜ 留意學生情緒狀態，早期識別有困難的學生</div>
+  </div>
+
+  <!-- S3: SEN -->
+  <div id="scenario-s3" class="sc-content">
+    <div class="sc">
+      <h3><span class="ico">🌟</span><span class="c-sage">特殊學習需要（SEN）學生支援</span></h3>
+      <div class="def sage">三層支援架構：課堂調適（第一層）→ 小組抽離（第二層）→ 個別化支援（第三層）</div>
+      <div style="overflow-x:auto;margin-top:14px;">
+      <table class="ctable th-sage">
+        <tr><th>SEN類型</th><th>主要特徵</th><th>中文科常見困難</th></tr>
+        <tr><td><strong>讀寫障礙</strong></td><td>閱讀、拼寫困難；字形混淆</td><td>如「己」「已」「巳」混淆；書寫速度慢</td></tr>
+        <tr><td><strong>ADHD</strong></td><td>難以專注、衝動、坐立不安</td><td>難以完成長篇閱讀；作文中途分心</td></tr>
+        <tr><td><strong>自閉症（ASD）</strong></td><td>社交困難、固執於規律</td><td>難以理解文章隱含意思；角色扮演感到不適</td></tr>
+        <tr><td><strong>智力障礙</strong></td><td>學習進度較慢，需更多重複</td><td>詞彙量不足；書寫和閱讀均落後</td></tr>
+        <tr><td><strong>言語障礙</strong></td><td>說話不清晰、語言發展遲緩</td><td>口頭報告困難；詞彙表達不足</td></tr>
+        <tr><td><strong>情緒行為問題</strong></td><td>情緒容易失控、焦慮</td><td>考試焦慮；拒絕完成寫作任務</td></tr>
+      </table>
+      </div>
+    </div>
+
+    <div class="sc" style="border-left:4px solid var(--sage);">
+      <h3><span class="ico">1️⃣</span><span class="c-sage">第一層：課堂內調適策略</span></h3>
+      <div class="g2">
+        <div>
+          <div style="font-weight:900;color:var(--rose);margin-bottom:8px;font-size:0.9rem;">📖 讀寫障礙學生</div>
+          <ul style="font-size:0.86rem;color:var(--text-s);line-height:1.8;list-style:none;">
+            <li>✅ 允許用電腦或平板打字代替手寫</li>
+            <li>✅ 生字練習減少抄寫次數，改為「看字造句」</li>
+            <li>✅ 提供有語音朗讀功能的電子課文</li>
+            <li>✅ 閱讀理解可先聆聽錄音，再回答問題</li>
+            <li>✅ 批改時重點關注內容，不過份扣錯別字分</li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-weight:900;color:var(--purple);margin-bottom:8px;font-size:0.9rem;">🎯 ADHD學生</div>
+          <ul style="font-size:0.86rem;color:var(--text-s);line-height:1.8;list-style:none;">
+            <li>✅ 把45分鐘分成多個10-15分鐘活動段</li>
+            <li>✅ 給予明確行為期望和計時器</li>
+            <li>✅ 允許在不影響他人的情況下輕微活動</li>
+            <li>✅ 以正強化代替懲罰：「你今天專心了3分鐘！」</li>
+            <li>✅ 座位安排在前排，方便即時支援</li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-weight:900;color:var(--teal);margin-bottom:8px;font-size:0.9rem;">🧩 ASD學生</div>
+          <ul style="font-size:0.86rem;color:var(--text-s);line-height:1.8;list-style:none;">
+            <li>✅ 提前告知課堂流程和任何改動</li>
+            <li>✅ 指示要具體清晰：「請翻到第15頁第2段」</li>
+            <li>✅ 角色扮演可讓ASD學生選擇觀察而非參與</li>
+            <li>✅ 避免突然改變座位或分組安排</li>
+            <li>✅ 書面指示比口頭指示更有效</li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-weight:900;color:var(--gold);margin-bottom:8px;font-size:0.9rem;">📋 通用調適策略</div>
+          <ul style="font-size:0.86rem;color:var(--text-s);line-height:1.8;list-style:none;">
+            <li>✅ 多感官教學：視、聽、動同時調動</li>
+            <li>✅ 分層工作紙：基礎、鞏固、延伸三版本</li>
+            <li>✅ 縮短任務：把長作文拆成幾個小步驟</li>
+            <li>✅ 額外時間：考試或作業給予延長時間</li>
+            <li>✅ 視覺提示：黑板貼上清晰的學習步驟圖</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sc" style="border-left:4px solid var(--gold);">
+      <h3><span class="ico">2️⃣</span><span class="c-gold">第二層：小組抽離支援</span></h3>
+      <table class="ctable th-gold">
+        <tr><th>類型</th><th>說明</th><th>中文科例子</th></tr>
+        <tr><td><strong>讀寫支援小組</strong></td><td>3-5人小組，針對閱讀和書寫困難</td><td>專門練習字形辨別、偏旁部首</td></tr>
+        <tr><td><strong>語言訓練小組</strong></td><td>由言語治療師帶領，改善說話能力</td><td>練習粵語聲調、說話流暢度</td></tr>
+        <tr><td><strong>社交技巧小組</strong></td><td>針對ASD學生，練習社交互動</td><td>角色扮演：如何在討論中表達意見</td></tr>
+      </table>
+    </div>
+
+    <div class="sc" style="border-left:4px solid var(--navy);">
+      <h3><span class="ico">3️⃣</span><span class="c-navy">第三層：個別化教育計劃（IEP）</span></h3>
+      <table class="ctable th-navy">
+        <tr><th>IEP元素</th><th>說明</th></tr>
+        <tr><td><strong>學生現有能力評估</strong></td><td>了解學生目前的中文閱讀、寫作和說話水平</td></tr>
+        <tr><td><strong>短期目標（6個月）</strong></td><td>例如：「能獨立閱讀200字文章，理解主要內容」</td></tr>
+        <tr><td><strong>長期目標（1年）</strong></td><td>例如：「能寫一篇100字記敘文，包含起因、經過、結果」</td></tr>
+        <tr><td><strong>支援措施</strong></td><td>列明教師、社工、言語治療師的各自角色</td></tr>
+        <tr><td><strong>評估和檢討</strong></td><td>每學期檢討目標達成情況，作出調整</td></tr>
+      </table>
+    </div>
+
+    <div class="principle-grid">
+      <div class="principle"><div class="pk" style="color:var(--sage);">🔑 接納多元</div><p>每個學生都有不同的學習方式，SEN學生只是需要不同的支援。</p></div>
+      <div class="principle"><div class="pk" style="color:var(--sage);">🔑 聚焦優勢</div><p>找出SEN學生的強項，讓他們在課堂中有成功的機會。</p></div>
+      <div class="principle"><div class="pk" style="color:var(--sage);">🔑 耐心為本</div><p>進步可能很慢，但每一小步都值得肯定。</p></div>
+      <div class="principle"><div class="pk" style="color:var(--sage);">🔑 尋求支援</div><p>教師不必獨力應對，善用學校的支援系統。</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 速記總覽 ══════════ -->
+<div id="page-memo" class="page">
+  <button class="back-btn" onclick="showHome()">← 返回首頁</button>
+  <div class="dh dh-multi">
+    <div class="big-emoji">📌</div>
+    <div><h2>速記總覽</h2><p>口訣・關鍵字・記憶法，一頁掌握全部重點</p></div>
+    <div class="dh-deco">📌</div>
+  </div>
+
+  <div class="sc">
+    <h3><span class="ico">🏆</span><span class="c-navy">終極記憶句</span></h3>
+    <div class="qblock" style="font-size:1.1rem;letter-spacing:3px;">「六讀情字問，語文教學穩」</div>
+    <div style="text-align:center;margin-top:10px;font-size:0.85rem;color:var(--text-s);">六層閱讀・讀寫結合・情境教學・字理識字・問題引導</div>
+  </div>
+
+  <div class="memo-grid">
+    <div class="memo-card"><h4>七個學習宗旨</h4><div class="motto">道智社科語美體</div><p>七個宗旨的首字</p></div>
+    <div class="memo-card" style="border-left-color:var(--navy);"><h4>國家安全十範疇</h4><div class="motto">政軍國文科網海太資核</div><p>十個範疇的首字</p></div>
+    <div class="memo-card" style="border-left-color:var(--rose);"><h4>十二個首要價值觀</h4><div class="motto">堅尊責國承誠關守同勤珍家</div><p>十二個首字</p></div>
+    <div class="memo-card"><h4>六層次閱讀</h4><div class="motto">複解整伸評創</div><p>由低到高，六個層次</p></div>
+    <div class="memo-card" style="border-left-color:var(--gold);"><h4>讀寫結合</h4><div class="motto">仿擴縮感續</div><p>五種讀寫結合方式</p></div>
+    <div class="memo-card" style="border-left-color:var(--rose);"><h4>情境教學</h4><div class="motto">視聽角生想</div><p>五種情境類型</p></div>
+    <div class="memo-card" style="border-left-color:var(--gold);"><h4>字理教學</h4><div class="motto">象指會形最多見</div><p>六書前四種</p></div>
+    <div class="memo-card" style="border-left-color:var(--purple);"><h4>提問教學</h4><div class="motto">低中高，事因創</div><p>三層六類提問</p></div>
+    <div class="memo-card"><h4>VARK學習風格</h4><div class="motto">視聽讀動</div><p>四種學習風格</p></div>
+    <div class="memo-card" style="border-left-color:var(--purple);"><h4>戲劇教學六技巧</h4><div class="motto">角定思熱即論</div><p>角色・定格・思路・熱座椅・即興・論壇</p></div>
+    <div class="memo-card" style="border-left-color:var(--sage);"><h4>合作學習</h4><div class="motto">拼想編輪評</div><p>五種合作學習結構</p></div>
+    <div class="memo-card" style="border-left-color:var(--sage);"><h4>SEN三層支援</h4><div class="motto">課堂→小組→個別</div><p>由廣到深的支援架構</p></div>
+    <div class="memo-card" style="border-left-color:var(--gold);"><h4>同事衝突五步法</h4><div class="motto">聽目據折請</div><p>聽・目標・據・折衷・請上級</p></div>
+    <div class="memo-card" style="border-left-color:var(--rose);"><h4>課堂失控五步法</h4><div class="motto">靜介撫因防</div><p>冷靜・介入・安撫・跟因・預防</p></div>
+  </div>
+
+  <div class="sc" style="margin-top:4px;">
+    <h3><span class="ico">📊</span><span class="c-navy">教學法完整對照表</span></h3>
+    <div style="overflow-x:auto;">
+    <table class="ctable th-navy">
+      <tr><th>#</th><th>教學法</th><th>核心理念</th><th>關鍵口訣</th><th>適用場景</th></tr>
+      <tr><td>1</td><td>六層次閱讀</td><td>由淺入深理解文本</td><td>複解整伸評創</td><td>閱讀理解課</td></tr>
+      <tr><td>2</td><td>讀寫結合</td><td>讀是根，寫是果</td><td>仿擴縮感續</td><td>寫作訓練課</td></tr>
+      <tr><td>3</td><td>情境教學</td><td>身臨其境學語文</td><td>境中學，學中用</td><td>新課導入</td></tr>
+      <tr><td>4</td><td>字理教學</td><td>以字源理解漢字</td><td>象指會形</td><td>識字寫字課</td></tr>
+      <tr><td>5</td><td>提問教學</td><td>由低階到高階思維</td><td>低中高，事因創</td><td>所有課型</td></tr>
+      <tr><td>6</td><td>VARK學習風格</td><td>因材施教，多元學習</td><td>視聽讀動</td><td>教學設計參考</td></tr>
+      <tr><td>7</td><td>戲劇教學</td><td>演中學，學中演</td><td>角定思熱即論</td><td>深化文本理解</td></tr>
+      <tr><td>8</td><td>合作學習</td><td>人人參與，共同負責</td><td>拼想編輪評</td><td>小組活動課</td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <strong>香港小學中文教師資源站</strong> ｜ 創立：<strong>MS WONG MAN TING（Chrissy 老師）</strong><br>
+  <span style="font-size:0.78rem;opacity:0.7;margin-top:4px;display:block;">教育資訊 · 教學法 · 情景應對 · 專業成長</span>
+</footer>
+
+<script>
+function showHome(){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-home').classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelector('.nav-btn').classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const pg=document.getElementById('page-'+id);
+  if(pg)pg.classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function switchSub(section,sub){
+  const contents=document.querySelectorAll('#page-'+section+' .sc-content');
+  contents.forEach(c=>c.classList.remove('active'));
+  const tabs=document.querySelectorAll('#page-'+section+' .stab');
+  tabs.forEach(t=>t.classList.remove('active'));
+  const el=document.getElementById(section+'-'+sub);
+  if(el)el.classList.add('active');
+  tabs.forEach(t=>{if(t.getAttribute('onclick')&&t.getAttribute('onclick').includes("'"+sub+"'"))t.classList.add('active');});
+}
+</script>
+</body>
+</html>
